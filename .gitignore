@@ -1,0 +1,22 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Node / Wrangler
+node_modules/
+.wrangler/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# OS / editor
+.DS_Store
+
+# Local runtime output
+*.log
+/tmp/
+.runtime/
+keys.txt
